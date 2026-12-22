@@ -1,3 +1,5 @@
+*Read this in [English](./README.en.md).*
+
 ### 🌤️ Weather Viewer ###
 
 Sistema de consulta, salvamento e comparação de previsões do tempo
